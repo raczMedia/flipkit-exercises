@@ -1,0 +1,18 @@
+{
+  "name": "flipkit-basic-examples",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "parcel src/index.html"
+  },
+  "keywords": [],
+  "author": "Joe Racz - @raczmedia",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.12.0",
+    "typescript": "^5.5.3"
+  },
+  "dependencies": {
+    "flipkit": "^1.0.32"
+  }
+}

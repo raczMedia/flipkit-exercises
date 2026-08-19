@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>FlipKit Examples</title>
+    <script src="app.ts" type="module"></script>
+    <link rel="stylesheet" href="main.css" media="screen" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="p-8">
+    <section id="collapseAnimation" class="mb-16">
+      <h2 class="text-2xl my-2">Collapse Animation</h2>
+      <p class="text-lg font-bold pl-2 flex items-center">
+        <span class="caret inline-flex rotate-90 text-2xl">›</span> The list
+      </p>
+      <ul class="list gap-y-1 flex flex-col">
+        <li class="list-item px-2 py-1">Item 1</li>
+        <li class="list-item px-2 py-1">Item 2</li>
+        <li class="list-item px-2 py-1">Item 3</li>
+      </ul>
+    </section>
+
+    <h2 class="text-2xl my-2">Grid Flow Animation</h2>
+    <section
+      id="gridAnimation"
+      class="grid gap-2 grid-cols-1 mb-16"
+    >
+      <div class="rectangle flex items-center justify-center" id="box-1">1</div>
+      <div class="rectangle flex items-center justify-center" id="box-2">2</div>
+      <div class="rectangle flex items-center justify-center" id="box-3">3</div>
+    </section>
+
+    <section id="positionAnimation" class="mb-16">
+      <h2 class="text-2xl my-2">Position Animation</h2>
+      <div class="grid gap-2 grid-cols-4">
+        <h4>Todo</h4>
+        <h4>in Progress</h4>
+      </div>
+      <div class="grid gap-2 grid-cols-4 items-start">
+        <div data-flip-key="board1" class="flex flex-col gap-2 bg-red-300 p-2 relative">
+          <div class="text-white bg-gray-400 px-2">Item 1</div>
+          <div class="text-white bg-gray-400 px-2">Item 2</div>
+          <div class="text-white bg-gray-400 px-2">Item 3</div>
+        </div>
+        <div data-flip-key="board2" class="flex flex-col gap-2 bg-green-200 p-2 relative">
+          <div class="text-white bg-gray-400 px-2">Item 1</div>
+          <div
+            class="text-white bg-gray-400 px-2 cursor-pointer"
+            data-flip-key="todo-item"
+          >
+            Click Me
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

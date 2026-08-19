@@ -1,0 +1,45 @@
+/* GRID */
+.rectangle {
+  height: 100px;
+  width: 100px;
+  color:white;
+  background-color: red;
+}
+.grid-cols-3 .rectangle {
+  height: 200px;
+  width: 200px;
+}
+#collapseAnimation {
+  cursor: pointer;
+}
+#collapseAnimation .list {
+  overflow-y: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  width: 600px;
+  overflow: hidden;
+}
+#collapseAnimation .list-item {
+  background-color: rgb(35, 164, 125);
+  padding: 10px 50px 10px 10px;
+  color: white;
+  border-radius: 10px;
+}
+.todo-item {
+  background-color: rgb(167, 164, 160);
+}
+#collapseAnimation.collapsed .list{
+  height: 0px;
+}
+#collapseAnimation.collapsed .caret{
+  transform: rotate(0deg);
+}
+.caret{
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+  top: -2px;
+  left: -2px;
+}
